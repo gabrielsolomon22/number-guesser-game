@@ -1,0 +1,13 @@
+# Number Guesser Game
+A simple number guessing game built with HTML, CSS, and JavaScript.
+
+## How to Play
+- Guess the secret number between 1 and 100.
+- You have 10 attempts.
+- The game tells you if your guess is too high, too low, or correct.
+- Click "Restart Game" to play again.
+
+## Features
+- Input validation
+- Feedback messages
+- Restart option
